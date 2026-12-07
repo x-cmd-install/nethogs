@@ -1,14 +1,3 @@
-- repo: nix_stable_25_11
-  srcname: nethogs
-  visiblename: nethogs
-  version: 0.8.8
-  origversion: null
-  status: outdated
-  summary: Small 'net top' tool, grouping bandwidth by process
-  maintainers:
-    - robert@rycee.net
-  licenses:
-    - GPL-2.0-or-later
 - repo: raspbian_testing
   subrepo: main
   srcname: nethogs
@@ -25,43 +14,35 @@
     - mpolkorny@gmail.com
   categories:
     - net
-- repo: raspbian_oldstable
-  subrepo: main
+- repo: chromebrew
   srcname: nethogs
-  binnames:
-    - nethogs
   visiblename: nethogs
-  version: 0.8.7
-  origversion: 0.8.7-2
-  status: outdated
-  maintainers:
-    - kretcheu@gmail.com
-  categories:
-    - net
-- repo: alpine_3_17
-  subrepo: community
-  srcname: nethogs
-  binname: nethogs-doc
-  visiblename: nethogs-doc
-  version: 0.8.7
-  origversion: 0.8.7-r0
-  status: outdated
-  summary: Top-like monitor for network traffic (documentation)
-  maintainers:
-    - jakub@jirutka.cz
+  version: 0.9.0
+  origversion: null
+  status: newest
+  summary: Linux 'net top' tool
   licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_17
-  subrepo: community
+    - GPL-2
+- repo: manjaro_testing
+  subrepo: extra
   srcname: nethogs
   binname: nethogs
   visiblename: nethogs
-  version: 0.8.7
-  origversion: 0.8.7-r0
-  status: outdated
-  summary: Top-like monitor for network traffic
-  maintainers:
-    - jakub@jirutka.cz
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  summary: A net top tool which displays traffic used per process instead of per IP or interface
+  licenses:
+    - GPL-2.0-or-later
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: nethogs
+  binname: nethogs
+  visiblename: nethogs
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  summary: A net top tool which displays traffic used per process instead of per IP or interface
   licenses:
     - GPL-2.0-or-later
 - repo: alpine_3_18
@@ -207,30 +188,30 @@
     - jakub@jirutka.cz
   licenses:
     - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: nethogs
-  binname: nethogs-doc
-  visiblename: nethogs-doc
-  version: 0.8.8
-  origversion: 0.8.8-r0
-  status: outdated
-  summary: Top-like monitor for network traffic (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_24_11
+- repo: nix_stable_24_05
   srcname: nethogs
   visiblename: nethogs
-  version: 0.8.8
+  version: 0.8.7
   origversion: null
   status: outdated
-  summary: Small 'net top' tool, grouping bandwidth by process
+  summary: A small 'net top' tool, grouping bandwidth by process
   maintainers:
     - robert@rycee.net
   licenses:
     - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: nethogs
+  binname: nethogs-doc
+  visiblename: nethogs-doc
+  version: 0.8.8
+  origversion: 0.8.8-r0
+  status: outdated
+  summary: Top-like monitor for network traffic (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - GPL-2.0-or-later
 - repo: alpine_3_24
   subrepo: community
   srcname: nethogs
@@ -245,6 +226,32 @@
   licenses:
     - GPL-2.0-or-later
 - repo: alpine_3_24
+  subrepo: community
+  srcname: nethogs
+  binname: nethogs-doc
+  visiblename: nethogs-doc
+  version: 0.8.8
+  origversion: 0.8.8-r0
+  status: outdated
+  summary: Top-like monitor for network traffic (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nethogs
+  binname: nethogs
+  visiblename: nethogs
+  version: 0.8.8
+  origversion: 0.8.8-r0
+  status: outdated
+  summary: Top-like monitor for network traffic
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
   subrepo: community
   srcname: nethogs
   binname: nethogs-doc
@@ -305,9 +312,9 @@
     - nethogs
     - nethogs-debuginfo
   visiblename: nethogs
-  version: 0.8.8
-  origversion: 0.8.8-alt1
-  status: outdated
+  version: 0.9.0
+  origversion: 0.9.0-alt1
+  status: newest
   summary: net top
   maintainers:
     - mike@altlinux.org
@@ -372,15 +379,6 @@
     - eduardoeae@aur
   licenses:
     - GPL
-- repo: chromebrew
-  srcname: nethogs
-  visiblename: nethogs
-  version: 0.9.0
-  origversion: null
-  status: newest
-  summary: Linux 'net top' tool
-  licenses:
-    - GPL-2
 - repo: debian_11
   subrepo: bullseye/main
   srcname: nethogs
@@ -533,20 +531,20 @@
     - GPL-1.0-or-later
   categories:
     - Unspecified
-- repo: fedora_39
-  subrepo: release
+- repo: fedora_40
+  subrepo: updates
   srcname: nethogs
   binnames:
     - nethogs
     - nethogs-debuginfo
     - nethogs-debugsource
   visiblename: nethogs
-  version: 0.8.7
-  origversion: 0.8.7-4.fc39
+  version: 0.8.8
+  origversion: 0.8.8-1.fc40
   status: outdated
   summary: A tool resembling top for network traffic
   licenses:
-    - GPL+
+    - GPL-1.0-or-later
   categories:
     - Unspecified
 - repo: fedora_40
@@ -565,33 +563,6 @@
     - GPL+
   categories:
     - Unspecified
-- repo: fedora_40
-  subrepo: updates
-  srcname: nethogs
-  binnames:
-    - nethogs
-    - nethogs-debuginfo
-    - nethogs-debugsource
-  visiblename: nethogs
-  version: 0.8.8
-  origversion: 0.8.8-1.fc40
-  status: outdated
-  summary: A tool resembling top for network traffic
-  licenses:
-    - GPL-1.0-or-later
-  categories:
-    - Unspecified
-- repo: nix_stable_25_05
-  srcname: nethogs
-  visiblename: nethogs
-  version: 0.8.8
-  origversion: null
-  status: outdated
-  summary: Small 'net top' tool, grouping bandwidth by process
-  maintainers:
-    - robert@rycee.net
-  licenses:
-    - GPL-2.0-or-later
 - repo: fedora_41
   subrepo: release
   srcname: nethogs
@@ -690,19 +661,6 @@
     - GPL-1.0-or-later
   categories:
     - Unspecified
-- repo: raspbian_stable
-  subrepo: main
-  srcname: nethogs
-  binnames:
-    - nethogs
-  visiblename: nethogs
-  version: 0.8.8
-  origversion: 0.8.8-1
-  status: outdated
-  maintainers:
-    - kretcheu@gmail.com
-  categories:
-    - net
 - repo: freebsd
   srcname: net/nethogs
   binname: nethogs
@@ -898,35 +856,35 @@
   summary: A net top tool which displays traffic used per process instead of per IP or interface
   licenses:
     - GPL-2.0-or-later
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: nethogs
-  binname: nethogs
-  visiblename: nethogs
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: newest
-  summary: A net top tool which displays traffic used per process instead of per IP or interface
-  licenses:
-    - GPL-2.0-or-later
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: nethogs
-  binname: nethogs
-  visiblename: nethogs
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: newest
-  summary: A net top tool which displays traffic used per process instead of per IP or interface
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_24_05
+- repo: nix_stable_24_11
   srcname: nethogs
   visiblename: nethogs
-  version: 0.8.7
+  version: 0.8.8
   origversion: null
   status: outdated
-  summary: A small 'net top' tool, grouping bandwidth by process
+  summary: Small 'net top' tool, grouping bandwidth by process
+  maintainers:
+    - robert@rycee.net
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_25_05
+  srcname: nethogs
+  visiblename: nethogs
+  version: 0.8.8
+  origversion: null
+  status: outdated
+  summary: Small 'net top' tool, grouping bandwidth by process
+  maintainers:
+    - robert@rycee.net
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_25_11
+  srcname: nethogs
+  visiblename: nethogs
+  version: 0.8.8
+  origversion: null
+  status: outdated
+  summary: Small 'net top' tool, grouping bandwidth by process
   maintainers:
     - robert@rycee.net
   licenses:
@@ -937,6 +895,17 @@
   version: 0.8.8
   origversion: null
   status: outdated
+  summary: Small 'net top' tool, grouping bandwidth by process
+  maintainers:
+    - robert@rycee.net
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_26_11
+  srcname: nethogs
+  visiblename: nethogs
+  version: 0.9.0
+  origversion: null
+  status: newest
   summary: Small 'net top' tool, grouping bandwidth by process
   maintainers:
     - robert@rycee.net
@@ -953,21 +922,6 @@
     - robert@rycee.net
   licenses:
     - GPL-2.0-or-later
-- repo: openeuler_22_03_lts_sp1
-  srcname: nethogs
-  binnames:
-    - nethogs
-    - nethogs-debuginfo
-    - nethogs-debugsource
-  visiblename: nethogs
-  version: 0.8.6
-  origversion: 0.8.6-2.oe2203sp1
-  status: outdated
-  summary: Nethogs is a small 'net top' tool
-  licenses:
-    - GPLv2+
-  categories:
-    - Unspecified
 - repo: openeuler_22_03_lts_sp3
   srcname: nethogs
   binnames:
@@ -1177,18 +1131,6 @@
   categories:
     - Monitoring
 - repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: nethogs
-  visiblename: nethogs
-  version: 0.8.5
-  origversion: 0.8.5-150000.3.3.1
-  status: outdated
-  summary: Network Bandwidth Usage Monitor
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Productivity/Networking/Diagnostic
-- repo: opensuse_leap_15_5
   subrepo: main/oss
   srcname: nethogs
   visiblename: nethogs
@@ -1198,6 +1140,18 @@
   summary: Network Bandwidth Usage Monitor
   licenses:
     - GPL-2.0+
+  categories:
+    - Productivity/Networking/Diagnostic
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: nethogs
+  visiblename: nethogs
+  version: 0.8.5
+  origversion: 0.8.5-150000.3.3.1
+  status: outdated
+  summary: Network Bandwidth Usage Monitor
+  licenses:
+    - GPL-2.0-or-later
   categories:
     - Productivity/Networking/Diagnostic
 - repo: opensuse_leap_15_6
@@ -1228,17 +1182,6 @@
     - GPL-2.0-or-later
   categories:
     - Productivity/Networking/Diagnostic
-- repo: parabola
-  subrepo: extra
-  srcname: nethogs
-  binname: nethogs
-  visiblename: nethogs
-  version: 0.9.0
-  origversion: 0.9.0-1
-  status: newest
-  summary: A net top tool which displays traffic used per process instead of per IP or interface
-  licenses:
-    - GPL-2.0-or-later
 - repo: pardus_21
   subrepo: main
   srcname: nethogs
@@ -1253,7 +1196,7 @@
   categories:
     - net
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: nethogs
   binnames:
     - nethogs
@@ -1266,7 +1209,7 @@
   categories:
     - net
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: nethogs
   binnames:
     - nethogs
@@ -1308,6 +1251,32 @@
     - net
 - repo: pureos_landing
   subrepo: landing/main
+  srcname: nethogs
+  binnames:
+    - nethogs
+  visiblename: nethogs
+  version: 0.8.8
+  origversion: 0.8.8-1
+  status: outdated
+  maintainers:
+    - kretcheu@gmail.com
+  categories:
+    - net
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: nethogs
+  binnames:
+    - nethogs
+  visiblename: nethogs
+  version: 0.8.7
+  origversion: 0.8.7-2
+  status: outdated
+  maintainers:
+    - kretcheu@gmail.com
+  categories:
+    - net
+- repo: raspbian_stable
+  subrepo: main
   srcname: nethogs
   binnames:
     - nethogs
@@ -1368,6 +1337,34 @@
   status: outdated
   maintainers:
     - korgie@gmail.com
+  categories:
+    - network
+- repo: slitaz_i486
+  srcname: nethogs
+  binname: nethogs
+  visiblename: nethogs
+  version: 0.8.5
+  origversion: null
+  status: outdated
+  summary: Small 'net top' tool.
+  maintainers:
+    - paul@slitaz.org
+  licenses:
+    - GPL
+  categories:
+    - network
+- repo: slitaz_x86_64
+  srcname: nethogs
+  binname: nethogs
+  visiblename: nethogs
+  version: 0.8.5
+  origversion: null
+  status: outdated
+  summary: Small 'net top' tool.
+  maintainers:
+    - paul@slitaz.org
+  licenses:
+    - GPL
   categories:
     - network
 - repo: solus

@@ -56,31 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 1 | 3 | 0 | 0 | 1 |
-| last60d | 2026-10-20 | 0 | 1 | 3 | 0 | 0 | 1 |
-| 90d | 2026-09-20 | 0 | 1 | 3 | 0 | 0 | 1 |
-| last180d | 2026-06-22 | 1 | 3 | 4 | 1 | 0 | 2 |
-| 360d | 2025-12-24 | 1 | 4 | 5 | 2 | 0 | 5 |
-| last720d | 2024-12-29 | 1 | 8 | 8 | 6 | 8 | 24 |
-
-## Distribution status
-
-Reported by **122** distros on [repology.org](https://repology.org/project/nethogs). **33** are ✅ on the latest upstream release, **78** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.9.0` | ✅ latest |
-| Debian 14 | `0.9.0` | ✅ latest |
-| Debian 13 | `0.8.8` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.8.8` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.8.7` | ⚠️ outdated |
-| Arch | `0.9.0` | ✅ latest |
-| Homebrew | `0.9.0` | ✅ latest |
-| Fedora rawhide | `0.9.0` | ✅ latest |
-| Nix unstable | `0.9.0` | ✅ latest |
-| Void | `0.8.8` | ⚠️ outdated |
-| Alpine edge | `0.8.8` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.9.0` | ✅ latest |
+| 30d | 2026-11-20 | 0 | 1 | 3 | 0 | 0 | 1 |
+| last60d | 2026-10-21 | 0 | 1 | 3 | 0 | 0 | 1 |
+| 90d | 2026-09-21 | 0 | 1 | 3 | 0 | 0 | 1 |
+| last180d | 2026-06-23 | 1 | 3 | 4 | 1 | 0 | 2 |
+| 360d | 2025-12-25 | 1 | 4 | 5 | 2 | 0 | 5 |
+| last720d | 2024-12-30 | 1 | 8 | 8 | 6 | 8 | 24 |
 
 ## Improve this data
 
@@ -91,4 +72,4 @@ Install metadata for nethogs lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:12:19Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:57:23Z._
